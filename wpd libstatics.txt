@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Library System</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Arial, Helvetica, sans-serif;
+background:#f4f6f9;
+}
+
+/* Header */
+
+header{
+background:#1e3a5f;
+color:white;
+padding:15px 60px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+header h1{
+margin:0;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+font-weight:500;
+}
+
+nav a:hover{
+text-decoration:underline;
+}
+
+/* Hero Section */
+
+.hero{
+background:linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+url("https://images.unsplash.com/photo-1507842217343-583bb7270b66");
+background-size:cover;
+background-position:center;
+height:380px;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+}
+
+.hero h2{
+font-size:42px;
+margin-bottom:10px;
+}
+
+.hero button{
+padding:12px 25px;
+border:none;
+background:#ffcc00;
+font-weight:bold;
+border-radius:5px;
+cursor:pointer;
+}
+
+.hero button:hover{
+background:#ffdb4d;
+}
+
+/* Containers */
+
+.container{
+width:85%;
+margin:auto;
+padding:40px 0;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:30px;
+}
+
+/* Cards */
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:8px;
+box-shadow:0 3px 10px rgba(0,0,0,0.15);
+text-align:center;
+cursor:pointer;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+box-shadow:0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Stats */
+
+.stats{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+text-align:center;
+}
+
+.stat{
+background:#1e3a5f;
+color:white;
+padding:30px;
+border-radius:8px;
+}
+
+/* Services */
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.service{
+background:white;
+padding:25px;
+border-radius:8px;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* Footer */
+
+footer{
+background:#1e3a5f;
+color:white;
+text-align:center;
+padding:15px;
+margin-top:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Smart Library</h1>
+
+<nav>
+<a href="#">Home</a>
+<a href="https://www.google.com/search?q=library+books" target="_blank">Books</a>
+<a href="https://www.google.com/search?q=library+membership" target="_blank">Members</a>
+<a href="https://www.google.com/search?q=library+services" target="_blank">Services</a>
+<a href="https://www.google.com/search?q=library+contact+information" target="_blank">Contact</a>
+</nav>
+
+</header>
+
+<section class="hero">
+<div>
+<h2>Welcome to the Smart Library System</h2>
+<p>Explore thousands of books and resources</p>
+<br>
+<button onclick="exploreLibrary()">Explore Books</button>
+</div>
+</section>
+
+<div class="container">
+
+<h2 class="section-title">Book Categories</h2>
+
+<div class="cards">
+
+<div class="card" onclick="openCategory('science books')">
+<h3>Science</h3>
+<p>Physics, Chemistry, Biology and research materials.</p>
+</div>
+
+<div class="card" onclick="openCategory('technology books')">
+<h3>Technology</h3>
+<p>Programming, AI, Software Engineering and IT.</p>
+</div>
+
+<div class="card" onclick="openCategory('literature books')">
+<h3>Literature</h3>
+<p>Classic novels, poetry and modern literature.</p>
+</div>
+
+<div class="card" onclick="openCategory('history books')">
+<h3>History</h3>
+<p>World history, culture and civilizations.</p>
+</div>
+
+</div>
+
+</div>
+
+<div class="container">
+
+<h2 class="section-title">Library Statistics</h2>
+
+<div class="stats">
+
+<div class="stat">
+<h2>25,000+</h2>
+<p>Total Books</p>
+</div>
+
+<div class="stat">
+<h2>8,500+</h2>
+<p>Active Members</p>
+</div>
+
+<div class="stat">
+<h2>1,200+</h2>
+<p>Daily Visitors</p>
+</div>
+
+<div class="stat">
+<h2>150+</h2>
+<p>Research Journals</p>
+</div>
+
+</div>
+
+</div>
+
+<div class="container">
+
+<h2 class="section-title">Library Services</h2>
+
+<div class="services">
+
+<div class="service">
+<h3>Book Borrowing</h3>
+<p>Members can borrow books easily using our digital system.</p>
+</div>
+
+<div class="service">
+<h3>Digital Library</h3>
+<p>Access thousands of eBooks and journals online.</p>
+</div>
+
+<div class="service">
+<h3>Reading Rooms</h3>
+<p>Quiet and comfortable reading spaces for students.</p>
+</div>
+
+<div class="service">
+<h3>Research Support</h3>
+<p>Get assistance with academic research and references.</p>
+</div>
+
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 Smart Library System | All Rights Reserved</p>
+</footer>
+
+<script>
+
+function openCategory(topic){
+window.open("https://www.google.com/search?q=" + topic , "_blank");
+}
+
+function exploreLibrary(){
+window.open("https://www.google.com/search?q=library+books+collection","_blank");
+}
+
+</script>
+
+</body>
+</html>
